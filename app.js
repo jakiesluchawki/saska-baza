@@ -1,7 +1,7 @@
 // Zasada utrzymania: oferty z data dodania 2025 albo tagiem typu
 // @ogloszenie archiwalne usuwamy z listy, bez przenoszenia do reject/benchmark.
 const searchState = {
-  lastUpdatedAt: "2026-11-30T02:58:26.949Z",
+  lastUpdatedAt: "2026-11-30T13:07:48.671Z",
   intervalMinutes: 15,
 };
 
