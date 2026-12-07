@@ -1,7 +1,7 @@
 // Zasada utrzymania: oferty z data dodania 2025 albo tagiem typu
 // @ogloszenie archiwalne usuwamy z listy, bez przenoszenia do reject/benchmark.
 const searchState = {
-  lastUpdatedAt: "2026-12-06T23:01:31.877Z",
+  lastUpdatedAt: "2026-12-07T04:13:49.656Z",
   intervalMinutes: 15,
 };
 
@@ -19,26 +19,6 @@ const offers = [
     location: { label: "Lizbonska", lat: 52.2276098, lng: 21.0641878, precision: "street" },
     facts: [
       "57 m2",
-      "3 pokoje",
-      "rynek 2 dni",
-      "auto 15 min",
-    ],
-    pros: ["Swiezy wynik z automatycznego przegladu; sprawdzic dopasowanie do must-have."],
-    cons: ["Do weryfikacji: aktualnosc, pelny koszt, winda albo parter z ogrodem, dwie sypialnie i pies."],
-  },
-  {
-    id: "auto-gratka-apartamentowiec-premium-3-pokoje-saska-kepa-3b175233",
-    status: "verify",
-    fromBrief: false,
-    discoveredAt: "2026-12-04T09:52:33.367Z",
-    marketDate: "2026-12-03",
-    updatedAt: "2026-12-03",
-    title: "Apartamentowiec premium. 3 pokoje. Saska Kepa",
-    source: "auto 15 min",
-    url: "https://gratka.pl/nieruchomosci/mieszkanie-warszawa-praga-poludnie-plac-przymierza/ob/49905821",
-    location: { label: "Saska Kepa", lat: 52.2329941, lng: 21.0571754, precision: "area" },
-    facts: [
-      "73 m2",
       "3 pokoje",
       "rynek 3 dni",
       "auto 15 min",
