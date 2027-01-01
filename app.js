@@ -1,32 +1,11 @@
 // Zasada utrzymania: oferty z data dodania 2025 albo tagiem typu
 // @ogloszenie archiwalne usuwamy z listy, bez przenoszenia do reject/benchmark.
 const searchState = {
-  lastUpdatedAt: "2026-12-31T21:33:38.205Z",
+  lastUpdatedAt: "2027-01-01T02:08:25.596Z",
   intervalMinutes: 15,
 };
 
-const offers = [
-  {
-    id: "auto-gratka-4-niezalezne-pokoje-w-cudownej-lokalizacji-i-swi-66a0f64b",
-    status: "verify",
-    fromBrief: false,
-    discoveredAt: "2026-12-28T20:21:36.880Z",
-    marketDate: "2026-12-28",
-    updatedAt: "2026-12-28",
-    title: "4 niezalezne pokoje w cudownej lokalizacji i swietnym standardzie",
-    source: "auto 15 min",
-    url: "https://gratka.pl/nieruchomosci/mieszkanie-warszawa-praga-poludnie-aleja-jerzego-waszyngtona/ob/50090604",
-    location: { label: "Saska Kepa", lat: 52.2329941, lng: 21.0571754, precision: "area" },
-    facts: [
-      "65 m2",
-      "4 pokoje",
-      "rynek 3 dni",
-      "auto 15 min",
-    ],
-    pros: ["Swiezy wynik z automatycznego przegladu; sprawdzic dopasowanie do must-have."],
-    cons: ["Do weryfikacji: aktualnosc, pelny koszt, winda albo parter z ogrodem, dwie sypialnie i pies."],
-  },
-];
+const offers = [];
 
 const alerts = [
   "Saska Kepa 3 pokoje winda 70 m2 wynajem",
